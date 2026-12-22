@@ -9,129 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Poppins',system-ui,sans-serif;color:#0B1830;background:#fff;line-height:1.6}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}
-ul,ol{padding:0;list-style:none}
-.w{max-width:1120px;margin:0 auto;padding:0 24px}
-.wm{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:20px;line-height:1}
-.wm b{background:#0066F4;color:#fff;padding:3px 8px;border-radius:6px}
-.dk .wm{color:#fff}
-header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #E6EAF1}
-header .w{display:flex;align-items:center;justify-content:space-between;height:70px}
-nav{display:flex;gap:30px;font-size:15px;font-weight:500;color:#4A5873}
-nav a:hover{color:#0066F4}
-.btn{display:inline-flex;align-items:center;gap:8px;background:#0066F4;color:#fff;font-weight:600;font-size:15px;padding:14px 24px;border-radius:10px;border:0;cursor:pointer;transition:background .15s}
-.btn:hover{background:#0055CC}
-.btn.wa{background:#077B2E}.btn.wa:hover{background:#066427}
-.btn.alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
-.btn.alt:hover{background:rgba(255,255,255,.1)}
-.btn.line{background:#fff;color:#0B1830;border:1px solid #CBD3E1}
-.btn.line:hover{background:#F4F6FA}
-.hero{background:#071A33;color:#fff}
-.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding-top:96px;padding-bottom:96px}
-.tag{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6FA0FF;margin-bottom:16px}
-.hero h1{font-size:54px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-bottom:22px}
-.hero h1 em{font-style:normal;color:#FECC06}
-.hero p.lead{font-size:18px;color:#B9C6DE;max-width:520px;margin-bottom:34px}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-.facts{display:flex;flex-wrap:wrap;gap:36px;margin-top:44px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
-.facts strong{display:block;font-size:22px;font-weight:700}
-.facts span{font-size:13px;color:#8FA0BF}
-.panel{background:#fff;color:#0B1830;border-radius:18px;padding:32px}
-.panel h3{font-size:18px;font-weight:700;margin-bottom:18px}
-.panel li{display:flex;gap:12px;padding:13px 0;border-top:1px solid #EDF0F6;font-size:15px}
-.panel li:first-child{border-top:0}
-.ck{flex:none;width:22px;height:22px;border-radius:50%;background:#E7F5EC;color:#077B2E;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;margin-top:2px}
-.panel .foot{margin-top:18px;padding-top:18px;border-top:1px solid #EDF0F6;display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:#4A5873}
-.panel .foot b{font-size:20px;color:#0B1830}
-section{padding:96px 0}
-section.alt{background:#F6F8FB}
-h2{font-size:36px;font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
-.sub{font-size:17px;color:#4A5873;max-width:600px;margin-bottom:52px}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0066F4;margin-bottom:12px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#fff;border:1px solid #E6EAF1;border-radius:16px;padding:30px;display:flex;flex-direction:column}
-.card .ic{width:46px;height:46px;border-radius:12px;background:#EEF4FF;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
-.card h3{font-size:19px;font-weight:600;margin-bottom:8px}
-.card p{font-size:14.5px;color:#4A5873;margin-bottom:16px}
-.card ul{font-size:14px;color:#33415C;margin-bottom:22px}
-.card li{padding:5px 0 5px 22px;position:relative}
-.card li:before{content:"✓";position:absolute;left:0;color:#077B2E;font-weight:700}
-.card .pr{margin-top:auto;padding-top:18px;border-top:1px solid #EDF0F6;font-weight:700;font-size:15px}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-.plan{border:1px solid #D9E0EC;border-radius:18px;padding:34px;background:#fff;display:flex;flex-direction:column}
-.plan.main{background:#0066F4;color:#fff;border-color:#0066F4}
-.plan h3{font-size:18px;font-weight:600;margin-bottom:4px}
-.plan .d{font-size:14px;color:#6B7A99;margin-bottom:22px}
-.plan.main .d{color:rgba(255,255,255,.8)}
-.plan .p{font-size:34px;font-weight:800;letter-spacing:-.01em}
-.plan .p small{font-size:15px;font-weight:500;opacity:.7}
-.plan .n{font-size:13px;opacity:.7;margin-bottom:24px}
-.plan ul{margin-bottom:28px;font-size:14.5px}
-.plan li{padding:7px 0 7px 24px;position:relative}
-.plan li:before{content:"✓";position:absolute;left:0;font-weight:700;color:#077B2E}
-.plan.main li:before{color:#fff}
-.plan .btn{margin-top:auto;justify-content:center}
-.plan.main .btn{background:#fff;color:#0066F4}
-.extras{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px 36px;font-size:15px;color:#4A5873}
-.extras b{color:#0B1830}
-.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
-.tl li{counter-increment:s;padding:0 28px 0 0;position:relative}
-.tl li:before{content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#0B1830;color:#fff;font-weight:700;margin-bottom:20px;position:relative;z-index:1}
-.tl li:after{content:"";position:absolute;top:22px;left:44px;right:0;height:2px;background:#D9E0EC}
-.tl li:last-child:after{display:none}
-.tl li:last-child:before{background:#0066F4}
-.tl h3{font-size:17px;font-weight:600;margin-bottom:6px}
-.tl p{font-size:14.5px;color:#4A5873}
-.tl .t{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;color:#0066F4;background:#EEF4FF;padding:3px 10px;border-radius:999px}
-.inc{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 28px}
-.inc h4{font-size:16px;font-weight:600;margin-bottom:6px;display:flex;gap:10px;align-items:center}
-.inc h4:before{content:"";width:10px;height:10px;border-radius:3px;background:#0066F4;flex:none}
-.inc p{font-size:14.5px;color:#4A5873;padding-left:20px}
-.faq{max-width:780px}
-details{border-bottom:1px solid #E1E6F0;padding:20px 0}
-summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-size:22px;line-height:1;color:#0066F4}
-details[open] summary:after{content:"–"}
-details p{margin-top:12px;color:#4A5873;font-size:15.5px}
-.cta{background:#0066F4;color:#fff;padding:72px 0}
-.cta .w{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
-.cta h2{margin-bottom:8px;font-size:32px}
-.cta p{color:rgba(255,255,255,.85);font-size:17px}
-.cta .btn{background:#fff;color:#0066F4}
-.ct{display:grid;grid-template-columns:1fr 1fr;gap:64px}
-.ct dl div{display:flex;gap:16px;padding:20px 0;border-top:1px solid #E6EAF1}
-.ct dl div:last-child{border-bottom:1px solid #E6EAF1}
-.ct dt{width:130px;flex:none;font-size:14px;color:#6B7A99}
-.ct dd{font-weight:600}
-footer{background:#071A33;color:#8FA0BF;font-size:14px}
-footer .w{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-top:56px;padding-bottom:40px}
-footer h4{color:#fff;font-size:14px;margin-bottom:14px}
-footer a{display:block;padding:4px 0}
-footer a:hover{color:#fff}
-footer p{max-width:300px;margin-top:14px}
-.copy{border-top:1px solid rgba(255,255,255,.1);padding:20px 0;font-size:13px}
-.copy .w{display:flex;justify-content:space-between;padding-top:0;padding-bottom:0;grid-template-columns:none}
-.flag{display:flex;height:5px}.flag i{flex:1}
-.fab{position:fixed;right:20px;bottom:20px;z-index:60;background:#077B2E;color:#fff;font-weight:600;font-size:14px;padding:13px 20px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
-@media(max-width:900px){
-nav{display:none}
-.hero .w{grid-template-columns:1fr;gap:40px;padding-top:56px;padding-bottom:56px}
-.hero h1{font-size:38px}
-.grid3,.plans,.inc{grid-template-columns:1fr}
-.tl{grid-template-columns:1fr 1fr;row-gap:36px}
-.tl li:after{display:none}
-.ct{grid-template-columns:1fr;gap:32px}
-footer .w{grid-template-columns:1fr}
-section{padding:64px 0}
-h2{font-size:28px}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="w">
@@ -175,7 +53,7 @@ h2{font-size:28px}
 <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div><h3>Application sur mesure</h3><p>Un outil développé pour votre façon de travailler.</p><ul><li>Plateforme ou outil métier</li><li>Comptes utilisateurs</li><li>Tableau de bord</li></ul><div class="pr">sur devis, dès 500 000 FCFA</div></div>
 <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Référencement (SEO)</h3><p>Apparaissez quand vos clients vous cherchent sur Google.</p><ul><li>Audit du site</li><li>Optimisation des pages</li><li>Suivi mensuel</li></ul><div class="pr">à partir de 75 000 FCFA/mois</div></div>
 <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Maintenance</h3><p>Votre site reste à jour et en bon état de marche.</p><ul><li>Mises à jour</li><li>Sauvegardes</li><li>Support technique</li></ul><div class="pr">à partir de 25 000 FCFA/mois</div></div>
-<div class="card" style="background:#071A33;border-color:#071A33;color:#fff"><h3 style="margin-top:6px">Un autre besoin ?</h3><p style="color:#B9C6DE">Refonte d'un site existant, ajout d'une fonctionnalité, projet particulier : expliquez-nous, nous vous répondons avec une proposition adaptée.</p><a class="btn" style="margin-top:auto;justify-content:center" href="#contact">Nous écrire</a></div>
+<div class="card card-dark"><h3>Un autre besoin ?</h3><p>Refonte d'un site existant, ajout d'une fonctionnalité, projet particulier : expliquez-nous, nous vous répondons avec une proposition adaptée.</p><a class="btn" href="#contact">Nous écrire</a></div>
 </div>
 </div></section>
 
@@ -240,7 +118,7 @@ h2{font-size:28px}
 <div>
 <div class="eyebrow">Contact</div>
 <h2>Parlons de votre projet</h2>
-<p class="sub" style="margin-bottom:28px">Dites-nous quel type de site vous voulez, votre budget approximatif et votre délai. Nous répondons avec un devis.</p>
+<p class="sub sub-tight">Dites-nous quel type de site vous voulez, votre budget approximatif et votre délai. Nous répondons avec un devis.</p>
 <div class="row"><a class="btn wa" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">WhatsApp</a><a class="btn line" href="mailto:bam616173@gmail.com?subject=Projet%20de%20site%20web">Envoyer un email</a></div>
 </div>
 <dl>
@@ -258,9 +136,10 @@ h2{font-size:28px}
 <div><h4>Contact</h4><a href="tel:+221776827294">+221 77 682 72 94</a><a href="mailto:bam616173@gmail.com">bam616173@gmail.com</a><a href="https://wa.me/221776827294">WhatsApp</a></div>
 </div>
 <div class="copy"><div class="w"><span>© 2026 Site Web 221</span><span>Dakar, Sénégal</span></div></div>
-<div class="flag"><i style="background:#077B2E"></i><i style="background:#FECC06"></i><i style="background:#E3121E"></i></div>
+<div class="flag"><i></i><i></i><i></i></div>
 </footer>
 <a class="fab" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">WhatsApp</a>
+<script src="script.js" defer></script>
 </body>
 </html>
 
