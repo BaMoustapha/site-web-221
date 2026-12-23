@@ -1,3 +1,7 @@
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/poppins-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Poppins;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/poppins-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/poppins-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/poppins-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:'Poppins',system-ui,sans-serif;color:#0B1830;background:#fff;line-height:1.6}
@@ -22,7 +26,7 @@ nav a:hover{color:#0066F4}
 .hero{background:#071A33;color:#fff}
 .hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding-top:96px;padding-bottom:96px}
 .tag{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6FA0FF;margin-bottom:16px}
-.hero h1{font-size:54px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-bottom:22px}
+.hero h1{font-size:54px;line-height:1.1;font-weight:700;letter-spacing:-.02em;margin-bottom:22px}
 .hero h1 em{font-style:normal;color:#FECC06}
 .hero p.lead{font-size:18px;color:#B9C6DE;max-width:520px;margin-bottom:34px}
 .row{display:flex;flex-wrap:wrap;gap:12px}
@@ -56,7 +60,7 @@ h2{font-size:36px;font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
 .plan h3{font-size:18px;font-weight:600;margin-bottom:4px}
 .plan .d{font-size:14px;color:#6B7A99;margin-bottom:22px}
 .plan.main .d{color:rgba(255,255,255,.8)}
-.plan .p{font-size:34px;font-weight:800;letter-spacing:-.01em}
+.plan .p{font-size:34px;font-weight:700;letter-spacing:-.01em}
 .plan .p small{font-size:15px;font-weight:500;opacity:.7}
 .plan .n{font-size:13px;opacity:.7;margin-bottom:24px}
 .plan ul{margin-bottom:28px;font-size:14.5px}

@@ -143,14 +143,13 @@
  }
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="w">
-<a href="#" class="logo"><img src="assets/logo.webp" width="150" height="52" alt="Site Web 221, retour en haut de page"></a>
+<a href="#" class="logo"><img src="assets/logo.webp" width="150" height="52" alt="Site Web 221, retour en haut de page" fetchpriority="high"></a>
 <nav><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#methode">Méthode</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
 <a class="btn" href="#contact">Devis gratuit</a>
 </div></header>
