@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className+=" js"</script>
 <title>Site Web 221 | Création de sites web à Dakar, Sénégal</title>
 <meta name="description" content="Agence web à Dakar : site vitrine dès 150 000 FCFA, boutique en ligne, application sur mesure et référencement. Devis gratuit sous 24 à 48h.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -148,12 +149,16 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Aller au contenu</a>
 <header><div class="w">
 <a href="#" class="logo"><img src="assets/logo.webp" width="150" height="52" alt="Site Web 221, retour en haut de page" fetchpriority="high"></a>
-<nav><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#methode">Méthode</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><svg class="i-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<nav id="menu" class="menu" aria-label="Navigation principale">
+<div class="links"><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#methode">Méthode</a><a href="#faq">Questions</a><a href="#contact">Contact</a></div>
 <a class="btn" href="#contact">Devis gratuit</a>
+</nav>
 </div></header>
-<main>
+<main id="main" tabindex="-1">
 <div class="hero"><div class="w">
 <div>
 <div class="tag">Agence web à Dakar</div>
@@ -167,13 +172,13 @@
 </div>
 </div>
 <div class="panel">
-<h3>Un site vitrine comprend</h3>
+<p class="panel-title">Un site vitrine comprend</p>
 <ul>
-<li><span class="ck">✓</span><span>3 à 5 pages sur mesure, pensées pour vos clients</span></li>
-<li><span class="ck">✓</span><span>Affichage adapté au téléphone, à la tablette et à l'ordinateur</span></li>
-<li><span class="ck">✓</span><span>Formulaire de contact et bouton WhatsApp</span></li>
-<li><span class="ck">✓</span><span>Bases du référencement Google</span></li>
-<li><span class="ck">✓</span><span>Mise en ligne et suivi après le lancement</span></li>
+<li><span class="ck" aria-hidden="true">✓</span><span>3 à 5 pages sur mesure, pensées pour vos clients</span></li>
+<li><span class="ck" aria-hidden="true">✓</span><span>Affichage adapté au téléphone, à la tablette et à l'ordinateur</span></li>
+<li><span class="ck" aria-hidden="true">✓</span><span>Formulaire de contact et bouton WhatsApp</span></li>
+<li><span class="ck" aria-hidden="true">✓</span><span>Bases du référencement Google</span></li>
+<li><span class="ck" aria-hidden="true">✓</span><span>Mise en ligne et suivi après le lancement</span></li>
 </ul>
 <div class="foot"><span>À partir de</span><b>150 000 FCFA</b></div>
 </div>
@@ -184,11 +189,11 @@
 <h2>Ce que nous réalisons</h2>
 <p class="sub">Cinq prestations, un seul interlocuteur du premier échange jusqu'au suivi.</p>
 <div class="grid3">
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div><h3>Site vitrine</h3><p>Présentez votre activité et soyez trouvé sur Google.</p><ul><li>3 à 5 pages</li><li>Adapté au mobile</li><li>Formulaire de contact</li></ul><div class="pr">à partir de 150 000 FCFA</div></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div><h3>Boutique en ligne</h3><p>Vendez vos produits en ligne, avec paiement mobile money.</p><ul><li>Shopify ou WooCommerce</li><li>Catalogue et stocks</li><li>Paiement mobile money</li></ul><div class="pr">à partir de 350 000 FCFA</div></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div><h3>Application sur mesure</h3><p>Un outil développé pour votre façon de travailler.</p><ul><li>Plateforme ou outil métier</li><li>Comptes utilisateurs</li><li>Tableau de bord</li></ul><div class="pr">sur devis, dès 500 000 FCFA</div></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Référencement (SEO)</h3><p>Apparaissez quand vos clients vous cherchent sur Google.</p><ul><li>Audit du site</li><li>Optimisation des pages</li><li>Suivi mensuel</li></ul><div class="pr">à partir de 75 000 FCFA/mois</div></div>
-<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Maintenance</h3><p>Votre site reste à jour et en bon état de marche.</p><ul><li>Mises à jour</li><li>Sauvegardes</li><li>Support technique</li></ul><div class="pr">à partir de 25 000 FCFA/mois</div></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div><h3>Site vitrine</h3><p>Présentez votre activité et soyez trouvé sur Google.</p><ul><li>3 à 5 pages</li><li>Adapté au mobile</li><li>Formulaire de contact</li></ul><div class="pr">à partir de 150 000 FCFA</div></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div><h3>Boutique en ligne</h3><p>Vendez vos produits en ligne, avec paiement mobile money.</p><ul><li>Shopify ou WooCommerce</li><li>Catalogue et stocks</li><li>Paiement mobile money</li></ul><div class="pr">à partir de 350 000 FCFA</div></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div><h3>Application sur mesure</h3><p>Un outil développé pour votre façon de travailler.</p><ul><li>Plateforme ou outil métier</li><li>Comptes utilisateurs</li><li>Tableau de bord</li></ul><div class="pr">sur devis, dès 500 000 FCFA</div></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Référencement (SEO)</h3><p>Apparaissez quand vos clients vous cherchent sur Google.</p><ul><li>Audit du site</li><li>Optimisation des pages</li><li>Suivi mensuel</li></ul><div class="pr">à partir de 75 000 FCFA/mois</div></div>
+<div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Maintenance</h3><p>Votre site reste à jour et en bon état de marche.</p><ul><li>Mises à jour</li><li>Sauvegardes</li><li>Support technique</li></ul><div class="pr">à partir de 25 000 FCFA/mois</div></div>
 <div class="card card-dark"><h3>Un autre besoin ?</h3><p>Refonte d'un site existant, ajout d'une fonctionnalité, projet particulier : expliquez-nous, nous vous répondons avec une proposition adaptée.</p><a class="btn" href="#contact">Nous écrire</a></div>
 </div>
 </div></section>
@@ -198,9 +203,9 @@
 <h2>Des prix annoncés dès le départ</h2>
 <p class="sub">Ces montants sont des points de départ. Le prix final dépend du nombre de pages, des fonctionnalités et du contenu, et il est fixé dans le devis avant de commencer.</p>
 <div class="plans">
-<div class="plan"><h3>Vitrine</h3><div class="d">Pour présenter votre activité</div><div class="p">150 000 <small>FCFA</small></div><div class="n">à partir de</div><ul><li>3 à 5 pages</li><li>Design adapté au mobile</li><li>Formulaire de contact</li><li>Bases du référencement</li></ul><a class="btn line" href="#contact">Demander un devis</a></div>
-<div class="plan main"><h3>Boutique en ligne</h3><div class="d">Pour vendre vos produits</div><div class="p">350 000 <small>FCFA</small></div><div class="n">à partir de</div><ul><li>Shopify ou WooCommerce</li><li>Paiement mobile money</li><li>Catalogue et gestion des stocks</li><li>Formation à la prise en main</li></ul><a class="btn" href="#contact">Demander un devis</a></div>
-<div class="plan"><h3>Sur mesure</h3><div class="d">Pour un projet spécifique</div><div class="p">Sur devis</div><div class="n">à partir de 500 000 FCFA</div><ul><li>Application ou plateforme dédiée</li><li>Fonctionnalités personnalisées</li><li>Architecture adaptée au besoin</li><li>Évolutions possibles</li></ul><a class="btn line" href="#contact">Demander un devis</a></div>
+<div class="plan"><h3>Vitrine</h3><div class="d">Pour présenter votre activité</div><div class="p">150 000 <small>FCFA</small></div><div class="n">à partir de</div><ul><li>3 à 5 pages</li><li>Design adapté au mobile</li><li>Formulaire de contact</li><li>Bases du référencement</li></ul><a class="btn line" aria-label="Demander un devis, offre Vitrine" href="#contact">Demander un devis</a></div>
+<div class="plan main"><h3>Boutique en ligne</h3><div class="d">Pour vendre vos produits</div><div class="p">350 000 <small>FCFA</small></div><div class="n">à partir de</div><ul><li>Shopify ou WooCommerce</li><li>Paiement mobile money</li><li>Catalogue et gestion des stocks</li><li>Formation à la prise en main</li></ul><a class="btn" aria-label="Demander un devis, offre Boutique en ligne" href="#contact">Demander un devis</a></div>
+<div class="plan"><h3>Sur mesure</h3><div class="d">Pour un projet spécifique</div><div class="p">Sur devis</div><div class="n">à partir de 500 000 FCFA</div><ul><li>Application ou plateforme dédiée</li><li>Fonctionnalités personnalisées</li><li>Architecture adaptée au besoin</li><li>Évolutions possibles</li></ul><a class="btn line" aria-label="Demander un devis, offre Sur mesure" href="#contact">Demander un devis</a></div>
 </div>
 <div class="extras"><span><b>SEO</b> : à partir de 75 000 FCFA/mois (audit à partir de 100 000 FCFA)</span><span><b>Maintenance</b> : à partir de 25 000 FCFA/mois</span></div>
 </div></section>
@@ -222,12 +227,12 @@
 <h2>Ce que vous retrouvez sur tous nos sites</h2>
 <p class="sub">Quel que soit le budget, ces points font partie du travail.</p>
 <div class="inc">
-<div><h4>Adapté au téléphone</h4><p>La majorité de vos visiteurs viennent du mobile. Chaque page est pensée pour un petit écran.</p></div>
-<div><h4>Pages légères</h4><p>Des pages qui s'affichent vite, y compris sur une connexion moyenne.</p></div>
-<div><h4>Contact direct</h4><p>Bouton WhatsApp, téléphone et email pour que vos clients vous joignent en un clic.</p></div>
-<div><h4>Bases du référencement</h4><p>Titres, descriptions et structure soignés pour que Google comprenne votre site.</p></div>
-<div><h4>Contenu clair</h4><p>Des textes courts et directs, rédigés avec vous, sans jargon.</p></div>
-<div><h4>Suivi après lancement</h4><p>Nous restons disponibles après la mise en ligne pour les ajustements.</p></div>
+<div><h3>Adapté au téléphone</h3><p>La majorité de vos visiteurs viennent du mobile. Chaque page est pensée pour un petit écran.</p></div>
+<div><h3>Pages légères</h3><p>Des pages qui s'affichent vite, y compris sur une connexion moyenne.</p></div>
+<div><h3>Contact direct</h3><p>Bouton WhatsApp, téléphone et email pour que vos clients vous joignent en un clic.</p></div>
+<div><h3>Bases du référencement</h3><p>Titres, descriptions et structure soignés pour que Google comprenne votre site.</p></div>
+<div><h3>Contenu clair</h3><p>Des textes courts et directs, rédigés avec vous, sans jargon.</p></div>
+<div><h3>Suivi après lancement</h3><p>Nous restons disponibles après la mise en ligne pour les ajustements.</p></div>
 </div>
 </div></section>
 
@@ -268,13 +273,13 @@
 <footer class="dk">
 <div class="w">
 <div><span class="logo logo-tile"><img src="assets/logo.webp" width="150" height="52" alt="Site Web 221" loading="lazy"></span><p>Agence de création de sites web basée à Dakar, au service des entreprises et des indépendants.</p></div>
-<div><h4>Navigation</h4><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#methode">Méthode</a><a href="#faq">Questions</a></div>
-<div><h4>Contact</h4><a href="tel:+221776827294">+221 77 682 72 94</a><a href="mailto:bam616173@gmail.com">bam616173@gmail.com</a><a href="https://wa.me/221776827294">WhatsApp</a></div>
+<nav aria-label="Pied de page"><p class="foot-title">Navigation</p><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#methode">Méthode</a><a href="#faq">Questions</a></nav>
+<div><p class="foot-title">Contact</p><a href="tel:+221776827294">+221 77 682 72 94</a><a href="mailto:bam616173@gmail.com">bam616173@gmail.com</a><a href="https://wa.me/221776827294">WhatsApp</a></div>
 </div>
 <div class="copy"><div class="w"><span>© 2026 Site Web 221</span><span>Dakar, Sénégal</span></div></div>
 <div class="flag"><i></i><i></i><i></i></div>
 </footer>
-<a class="fab" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">WhatsApp</a>
+<a class="fab" aria-label="Écrire sur WhatsApp" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">WhatsApp</a>
 <script src="script.js" defer></script>
 </body>
 </html>
