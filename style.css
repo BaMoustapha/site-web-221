@@ -167,3 +167,13 @@ footer .w{grid-template-columns:1fr}
 section{padding:64px 0}
 h2{font-size:28px}
 }
+.works-section{border-top:1px solid #E6EAF1;border-bottom:1px solid #E6EAF1}
+.works-section[hidden]{display:none}
+.work{display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid #E6EAF1;border-radius:16px}
+.work-img{display:flex;align-items:center;justify-content:center;aspect-ratio:8/5;padding:16px;background:#EEF4FF;color:#5B6987;font-size:14px;text-align:center}
+.work-img img{display:block;width:100%;height:100%;object-fit:cover}
+.work-body{display:flex;flex-direction:column;gap:8px;padding:24px}
+.work-type{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0055CC}
+.work h3{font-size:19px;font-weight:600}
+.work-body p:not(.work-type){font-size:14.5px;color:#4A5873}
+.work-body a{margin-top:6px;font-weight:600;font-size:15px;color:#0055CC;text-decoration:underline;text-underline-offset:3px}

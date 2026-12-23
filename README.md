@@ -19,3 +19,6 @@ Si un domaine personnalisé est ajouté, remplacer l'adresse dans `index.html` (
 - Email : bam616173@gmail.com
 - Couleurs : bleu #0066F4, vert #077B2E, jaune #FECC06, rouge #E3121E, marine #071A33
 - Police : Poppins
+
+## Ajouter les réalisations
+La section `#realisations` de `index.html` est prête mais masquée (attribut `hidden`). Les emplacements à remplir sont marqués `TODO`. Le mode d'emploi est dans le commentaire au-dessus de la section. Les captures vont dans `assets/realisations/` en WebP, 640 x 400 px.
