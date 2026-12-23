@@ -275,3 +275,5 @@ footer .btn:hover{color:#fff}
 .cta .btn.alt:hover{background:rgba(255,255,255,.12)}
 @media(max-width:900px){.about .w{grid-template-columns:1fr;gap:36px}.cta h2{font-size:28px}}
 @media(min-width:901px){.cta .row{flex-direction:column;align-items:stretch;flex:none;width:300px}.cta .row .btn{justify-content:center}.cta h2{max-width:580px}}
+main>section,.cta{content-visibility:auto;contain-intrinsic-size:auto 700px}
+#contact{content-visibility:visible}
