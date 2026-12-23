@@ -1,12 +1,18 @@
 # Site Web 221
 
-Site vitrine statique de l'agence Site Web 221 (Dakar). Un seul fichier : index.html.
+Site vitrine statique de l'agence Site Web 221 (Dakar). Pas de framework, pas d'étape de build.
+
+## Fichiers
+- `index.html`, `style.css`, `script.js` : le site
+- `assets/` : logo, icônes, image de partage
+- `robots.txt`, `sitemap.xml`, `site.webmanifest`, `favicon.ico` : référencement et icônes
 
 ## Publier
-    vercel --prod
+Chaque `git push` sur `main` déploie le site sur Vercel (projet `site-web-221`).
 
-Projet Vercel : site-web-221
-Adresse actuelle : https://site-web-221-moustaphas-projects-e61550c2.vercel.app
+Adresse publique : https://site-web-221.vercel.app
+
+Si un domaine personnalisé est ajouté, remplacer l'adresse dans `index.html` (canonical, Open Graph, JSON-LD), `robots.txt` et `sitemap.xml`.
 
 ## Infos de l'agence
 - Tel / WhatsApp : +221 77 682 72 94
