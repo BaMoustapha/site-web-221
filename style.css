@@ -21,6 +21,9 @@ header .w{display:flex;align-items:center;justify-content:space-between;height:7
 .links a{position:relative;padding:6px 0;transition:color .15s}
 .links a:hover{color:#0B1830}
 @media(min-width:901px){.links a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#0066F4;transform:scaleX(0);transform-origin:left;transition:transform .2s ease-out}.links a:hover:after{transform:scaleX(1)}}
+.tel{display:inline-flex;align-items:center;min-height:48px;margin-right:20px;font-size:15px;font-weight:600;color:#0B1830;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tel:hover{color:#0055CC}
+@media(min-width:901px) and (max-width:1080px){.tel{display:none}}
 .nav-toggle{display:none;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-10px;padding:0;background:transparent;border:0;border-radius:10px;color:#0B1830;cursor:pointer}
 .nav-toggle .i-close,.nav-toggle[aria-expanded=true] .i-open{display:none}
 .nav-toggle[aria-expanded=true] .i-close{display:block}
@@ -170,6 +173,7 @@ footer p{max-width:300px;margin-top:14px}
 .links a{padding:14px 0;border-top:1px solid #EDF0F6}
 .links a:first-child{border-top:0}
 .menu .btn{justify-content:center;margin:12px 0 4px}
+.tel{margin:0;padding:14px 0;border-top:1px solid #EDF0F6;font-size:16px}
 header .w{flex-wrap:wrap;height:auto;min-height:70px}
 .js .nav-toggle{display:inline-flex}
 .js .menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid #E6EAF1;padding:8px 24px 20px}
