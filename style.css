@@ -37,7 +37,7 @@ main:focus{outline:0}
 .hero{background:#071A33;color:#fff}
 .hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding-top:96px;padding-bottom:96px}
 .tag{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#6FA0FF;margin-bottom:16px}
-.hero h1{font-size:54px;line-height:1.1;font-weight:700;letter-spacing:-.02em;margin-bottom:22px}
+.hero h1{text-wrap:balance;font-size:54px;line-height:1.1;font-weight:700;letter-spacing:-.02em;margin-bottom:22px}
 .hero h1 em{font-style:normal;color:#FECC06}
 .hero p.lead{font-size:18px;color:#B9C6DE;max-width:520px;margin-bottom:34px}
 .row{display:flex;flex-wrap:wrap;gap:12px}
@@ -53,7 +53,7 @@ main:focus{outline:0}
 .panel .foot b{font-size:20px;color:#0B1830}
 section{padding:96px 0}
 section.alt{background:#F6F8FB}
-h2{font-size:36px;font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
+h2{text-wrap:balance;font-size:36px;font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
 .sub{font-size:17px;color:#4A5873;max-width:600px;margin-bottom:52px}
 .eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0066F4;margin-bottom:12px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -81,8 +81,8 @@ h2{font-size:36px;font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
 .plan.main li:before{color:#fff}
 .plan .btn{margin-top:auto;justify-content:center}
 .plan.main .btn{background:#fff;color:#0066F4}
-.extras{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px 36px;font-size:15px;color:#4A5873}
-.extras b{color:#0B1830}
+.more{margin-top:22px}
+.pr-note{display:block;margin-top:2px;font-size:13px;font-weight:500;color:#5B6987}
 .tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
 .tl li{counter-increment:s;padding:0 28px 0 0;position:relative}
 .tl li:before{content:counter(s);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#0B1830;color:#fff;font-weight:700;margin-bottom:20px;position:relative;z-index:1}
@@ -157,6 +157,8 @@ header .w{flex-wrap:wrap;height:auto;min-height:70px}
 .js .menu.open{display:flex}
 .hero .w{grid-template-columns:1fr;gap:40px;padding-top:56px;padding-bottom:56px}
 .hero h1{font-size:38px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin-top:32px}
+.facts strong{font-size:19px}
 .grid3,.plans,.inc{grid-template-columns:1fr}
 .tl{grid-template-columns:1fr 1fr;row-gap:36px}
 .tl li:after{display:none}
