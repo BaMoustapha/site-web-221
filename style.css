@@ -108,7 +108,23 @@ details p{margin-top:12px;color:#4A5873;font-size:15.5px}
 .cta h2{margin-bottom:8px;font-size:32px}
 .cta p{color:#fff;font-size:17px}
 .cta .btn{background:#fff;color:#0066F4}
-.ct{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;grid-template-areas:"intro form" "info form";grid-template-rows:auto 1fr}
+.ct-intro{grid-area:intro}
+.ct-form{grid-area:form}
+.ct-info{grid-area:info;align-self:start}
+.ct-mail{margin-top:20px;font-size:15px}
+.ct-mail a{color:#0055CC;text-decoration:underline;text-underline-offset:3px}
+.ct-form{display:flex;flex-direction:column;gap:18px;border:1px solid #E6EAF1;border-radius:16px;padding:32px;background:#fff}
+.field label{display:block;margin-bottom:6px;font-size:14px;font-weight:600}
+.field input,.field select,.field textarea{display:block;width:100%;font:inherit;font-size:16px;color:#0B1830;background:#fff;border:1px solid #7B88A3;border-radius:10px;padding:12px 14px}
+.field textarea{resize:vertical;min-height:110px}
+.field [aria-invalid=true]{border-color:#E3121E;border-width:2px}
+.note{font-size:13.5px;color:#5B6987}
+.note a{color:#0055CC;text-decoration:underline}
+.form-status{font-size:14.5px;color:#33415C}
+.form-status:empty{display:none}
+.form-status a{color:#0055CC;text-decoration:underline;font-weight:600}
+.ct-form .btn{justify-content:center}
 .ct dl div{display:flex;gap:16px;padding:20px 0;border-top:1px solid #E6EAF1}
 .ct dl div:last-child{border-bottom:1px solid #E6EAF1}
 .ct dt{width:130px;flex:none;font-size:14px;color:#5B6987}
@@ -144,7 +160,9 @@ header .w{flex-wrap:wrap;height:auto;min-height:70px}
 .grid3,.plans,.inc{grid-template-columns:1fr}
 .tl{grid-template-columns:1fr 1fr;row-gap:36px}
 .tl li:after{display:none}
-.ct{grid-template-columns:1fr;gap:32px}
+.ct{grid-template-columns:1fr;gap:28px;grid-template-areas:"intro" "form" "info";grid-template-rows:none}
+.ct-form{padding:24px 20px}
+.ct-intro .sub{margin-bottom:0}
 footer .w{grid-template-columns:1fr}
 section{padding:64px 0}
 h2{font-size:28px}

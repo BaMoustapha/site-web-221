@@ -40,3 +40,85 @@
     if (window.innerWidth > 900 && isOpen()) setOpen(false);
   });
 })();
+
+/* Formulaire de devis : compose un message et ouvre WhatsApp, sans serveur. */
+(function () {
+  var form = document.getElementById("devis-form");
+  var status = document.getElementById("devis-status");
+  if (!form || !status) return;
+
+  var NUMERO = "221776827294";
+
+  function valeur(nom) {
+    return form.elements[nom].value.replace(/\s+/g, " ").trim();
+  }
+
+  function composerMessage() {
+    var lignes = [
+      "Bonjour, je souhaite un devis pour un site web.",
+      "",
+      "Nom : " + valeur("nom"),
+      "Type de site : " + valeur("type"),
+      "Budget : " + valeur("budget"),
+      "Délai : " + valeur("delai")
+    ];
+    var projet = form.elements.message.value.trim();
+    if (projet) lignes.push("", "Projet : " + projet);
+    return lignes.join("\n");
+  }
+
+  function champsInvalides() {
+    var invalides = [];
+    ["nom", "type"].forEach(function (nom) {
+      var champ = form.elements[nom];
+      var vide = champ.value.trim() === "";
+      champ.setAttribute("aria-invalid", String(vide));
+      if (vide) invalides.push(champ);
+    });
+    return invalides;
+  }
+
+  form.addEventListener("input", function (event) {
+    if (event.target.getAttribute("aria-invalid") === "true" && event.target.value.trim() !== "") {
+      event.target.setAttribute("aria-invalid", "false");
+    }
+  });
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    var invalides = champsInvalides();
+    if (invalides.length) {
+      status.textContent = "Merci de renseigner votre nom et le type de site.";
+      invalides[0].focus();
+      return;
+    }
+    var url = "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(composerMessage());
+    var lien = document.createElement("a");
+    lien.href = url;
+    lien.target = "_blank";
+    lien.rel = "noopener";
+    document.body.appendChild(lien);
+    lien.click();
+    document.body.removeChild(lien);
+    status.textContent = "";
+    var texte = document.createTextNode("WhatsApp s'ouvre avec votre message. Si rien ne se passe, ");
+    var secours = document.createElement("a");
+    secours.href = url;
+    secours.target = "_blank";
+    secours.rel = "noopener";
+    secours.textContent = "ouvrir WhatsApp ici";
+    status.appendChild(texte);
+    status.appendChild(secours);
+    status.appendChild(document.createTextNode("."));
+  });
+})();
+
+/* Le bouton flottant WhatsApp se masque quand la section contact est visible. */
+(function () {
+  var bouton = document.querySelector(".fab");
+  var contact = document.getElementById("contact");
+  if (!bouton || !contact || !("IntersectionObserver" in window)) return;
+  new IntersectionObserver(function (entrees) {
+    bouton.hidden = entrees[0].isIntersecting;
+  }, { threshold: 0.15 }).observe(contact);
+})();

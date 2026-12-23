@@ -256,18 +256,51 @@
 </div></div>
 
 <section id="contact"><div class="w ct">
-<div>
+<div class="ct-intro">
 <div class="eyebrow">Contact</div>
 <h2>Parlons de votre projet</h2>
-<p class="sub sub-tight">Dites-nous quel type de site vous voulez, votre budget approximatif et votre délai. Nous répondons avec un devis.</p>
-<div class="row"><a class="btn wa" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">WhatsApp</a><a class="btn line" href="mailto:bam616173@gmail.com?subject=Projet%20de%20site%20web">Envoyer un email</a></div>
+<p class="sub sub-tight">Remplissez ce formulaire : WhatsApp s'ouvre avec votre message prêt à envoyer. Nous répondons avec un devis.</p>
 </div>
+<form class="ct-form" id="devis-form" novalidate>
+<p class="note">Les champs marqués d'une étoile sont obligatoires.</p>
+<div class="field"><label for="f-nom">Nom <span aria-hidden="true">*</span></label><input id="f-nom" name="nom" type="text" autocomplete="name" required maxlength="80"></div>
+<div class="field"><label for="f-type">Type de site <span aria-hidden="true">*</span></label><select id="f-type" name="type" required>
+<option value="">Choisir</option>
+<option>Site vitrine</option>
+<option>Boutique en ligne</option>
+<option>Application sur mesure</option>
+<option>Référencement (SEO)</option>
+<option>Maintenance</option>
+<option>Refonte d'un site existant</option>
+<option>Autre projet</option>
+</select></div>
+<div class="field"><label for="f-budget">Budget</label><select id="f-budget" name="budget">
+<option>Je ne sais pas encore</option>
+<option>150 000 à 350 000 FCFA</option>
+<option>350 000 à 500 000 FCFA</option>
+<option>Plus de 500 000 FCFA</option>
+</select></div>
+<div class="field"><label for="f-delai">Délai souhaité</label><select id="f-delai" name="delai">
+<option>Pas de date précise</option>
+<option>Dès que possible</option>
+<option>Sous 1 mois</option>
+<option>Dans 1 à 3 mois</option>
+</select></div>
+<div class="field"><label for="f-msg">Votre projet en quelques mots</label><textarea id="f-msg" name="message" rows="4" maxlength="600"></textarea></div>
+<button class="btn wa" type="submit">Envoyer sur WhatsApp</button>
+<p class="form-status" id="devis-status" role="status"></p>
+<noscript><p class="note">JavaScript est désactivé. Écrivez-nous directement sur <a href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">WhatsApp</a>.</p></noscript>
+<p class="note">Ce bouton ouvre WhatsApp. Rien n'est enregistré sur ce site.</p>
+</form>
+<div class="ct-info">
 <dl>
 <div><dt>Téléphone</dt><dd><a href="tel:+221776827294">+221 77 682 72 94</a></dd></div>
 <div><dt>Email</dt><dd><a href="mailto:bam616173@gmail.com">bam616173@gmail.com</a></dd></div>
 <div><dt>Zone</dt><dd>Dakar et tout le Sénégal, clients internationaux à distance</dd></div>
 <div><dt>Horaires</dt><dd>Lundi au vendredi, 9h à 18h</dd></div>
 </dl>
+<p class="ct-mail"><a href="mailto:bam616173@gmail.com?subject=Projet%20de%20site%20web">Préférez-vous écrire par email ?</a></p>
+</div>
 </div></section>
 </main>
 <footer class="dk">
