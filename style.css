@@ -131,10 +131,10 @@ h3{color:var(--ink)}
 
 /* contact */
 .dl-contact{margin-top:40px}
-.dl-contact div{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.dl-contact div{padding:16px 0;border-top:1px solid var(--line)}
 .dl-contact div:last-child{border-bottom:1px solid var(--line)}
-.dl-contact dt{flex:none;width:110px;font-size:14px;color:var(--muted)}
-.dl-contact dd{font-weight:500;color:var(--ink)}
+.dl-contact dt{font-size:14px;color:var(--muted)}
+.dl-contact dd{margin-top:2px;font-weight:500;color:var(--ink);overflow-wrap:anywhere}
 .ct-mail{margin-top:24px;font-size:15px}
 .ct-form{display:flex;flex-direction:column;gap:20px}
 .field label{display:block;margin-bottom:6px;font-size:14px;font-weight:600;color:var(--ink)}
