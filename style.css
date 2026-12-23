@@ -277,3 +277,6 @@ footer .btn:hover{color:#fff}
 @media(min-width:901px){.cta .row{flex-direction:column;align-items:stretch;flex:none;width:300px}.cta .row .btn{justify-content:center}.cta h2{max-width:580px}}
 main>section,.cta{content-visibility:auto;contain-intrinsic-size:auto 700px}
 #contact{content-visibility:visible}
+
+.field-error{margin-top:6px;font-size:13.5px;font-weight:500;color:#C4101B}
+.field-error:empty{display:none}

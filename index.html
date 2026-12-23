@@ -399,8 +399,8 @@ Ne rien publier sans l'accord du client. Pas de chiffres ni de témoignages non 
 </div>
 <form class="ct-form" id="devis-form" novalidate>
 <p class="note">Les champs marqués d'une étoile sont obligatoires.</p>
-<div class="field"><label for="f-nom">Nom <span aria-hidden="true">*</span></label><input id="f-nom" name="nom" type="text" autocomplete="name" required maxlength="80"></div>
-<div class="field"><label for="f-type">Type de site <span aria-hidden="true">*</span></label><select id="f-type" name="type" required>
+<div class="field"><label for="f-nom">Nom <span aria-hidden="true">*</span></label><input id="f-nom" name="nom" type="text" autocomplete="name" required maxlength="80" aria-describedby="err-nom"><p class="field-error" id="err-nom"></p></div>
+<div class="field"><label for="f-type">Type de site <span aria-hidden="true">*</span></label><select id="f-type" name="type" required aria-describedby="err-type">
 <option value="">Choisir</option>
 <option>Site vitrine</option>
 <option>Boutique en ligne</option>
@@ -409,7 +409,7 @@ Ne rien publier sans l'accord du client. Pas de chiffres ni de témoignages non 
 <option>Maintenance</option>
 <option>Refonte d'un site existant</option>
 <option>Autre projet</option>
-</select></div>
+</select><p class="field-error" id="err-type"></p></div>
 <div class="field"><label for="f-budget">Budget</label><select id="f-budget" name="budget">
 <option>Je ne sais pas encore</option>
 <option>150 000 à 350 000 FCFA</option>

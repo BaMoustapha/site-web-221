@@ -67,12 +67,23 @@
     return lignes.join("\n");
   }
 
+  var MESSAGES = {
+    nom: "Indiquez votre nom.",
+    type: "Choisissez un type de site."
+  };
+
+  function afficherErreur(nom, message) {
+    var zone = document.getElementById("err-" + nom);
+    if (zone) zone.textContent = message;
+  }
+
   function champsInvalides() {
     var invalides = [];
     ["nom", "type"].forEach(function (nom) {
       var champ = form.elements[nom];
       var vide = champ.value.trim() === "";
       champ.setAttribute("aria-invalid", String(vide));
+      afficherErreur(nom, vide ? MESSAGES[nom] : "");
       if (vide) invalides.push(champ);
     });
     return invalides;
@@ -81,6 +92,8 @@
   form.addEventListener("input", function (event) {
     if (event.target.getAttribute("aria-invalid") === "true" && event.target.value.trim() !== "") {
       event.target.setAttribute("aria-invalid", "false");
+      afficherErreur(event.target.name, "");
+      if (!form.querySelector("[aria-invalid=true]")) status.textContent = "";
     }
   });
 
@@ -88,7 +101,7 @@
     event.preventDefault();
     var invalides = champsInvalides();
     if (invalides.length) {
-      status.textContent = "Merci de renseigner votre nom et le type de site.";
+      status.textContent = invalides.length > 1 ? "Deux champs sont à corriger." : "Un champ est à corriger.";
       invalides[0].focus();
       return;
     }
