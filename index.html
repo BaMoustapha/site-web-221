@@ -154,7 +154,7 @@
 <a href="#" class="logo"><img src="assets/logo.webp" width="150" height="52" alt="Site Web 221, retour en haut de page" fetchpriority="high"></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><svg class="i-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 <nav id="menu" class="menu" aria-label="Navigation principale">
-<div class="links"><a href="#services">Services et tarifs</a><a href="#methode">Méthode</a><a href="#faq">Questions</a><a href="#contact">Contact</a></div>
+<div class="links"><a href="#a-propos">À propos</a><a href="#services">Services et tarifs</a><a href="#methode">Méthode</a><a href="#faq">Questions</a><a href="#contact">Contact</a></div>
 <a class="tel" href="tel:+221776827294" aria-label="Appeler le +221 77 682 72 94">+221 77 682 72 94</a>
 <a class="btn" href="#contact">Devis gratuit</a>
 </nav>
@@ -253,19 +253,25 @@ Supprimer les <li> inutiles. Aucun logo sans autorisation.
 </div></section>
 
 <!--
-TODO À propos. Section masquée par hidden : retirez-le quand la photo et le texte sont prêts.
-1. Remplacer le bloc .about-img par : <img src="assets/a-propos.webp" width="640" height="800" alt="Description de la photo" loading="lazy">
-2. Remplacer les textes TODO par votre présentation réelle (qui vous êtes, depuis quand, comment vous travaillez).
-3. Ajouter <a href="#a-propos">À propos</a> dans le menu (.links).
+Photo À propos (optionnel) : pour ajouter une photo, insérer dans la colonne .about-facts, avant la liste :
+<img class="about-photo" src="assets/a-propos.webp" width="640" height="800" alt="Description de la photo" loading="lazy">
+Ne publier que des photos réelles et autorisées.
 -->
-<section id="a-propos" class="about alt" hidden><div class="w">
-<div class="about-img">TODO : photo, 640 x 800 px, format WebP</div>
+<section id="a-propos" class="about"><div class="w">
 <div>
 <div class="eyebrow">À propos</div>
-<h2>TODO : titre de présentation</h2>
-<p class="sub">TODO : deux ou trois phrases sur qui vous êtes et comment vous travaillez.</p>
+<h2>Une agence web à Dakar, pour les entreprises d'ici</h2>
+<p class="sub">Site Web 221 crée des sites vitrines, des boutiques en ligne et des applications sur mesure pour les entreprises et les indépendants au Sénégal. Nous travaillons aussi à distance avec des clients à l'international.</p>
+<p class="sub">Notre façon de travailler tient en trois points : un devis clair avant de commencer, une maquette que vous validez avant le développement, et un suivi après la mise en ligne.</p>
 <a class="btn wa" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">Écrire sur WhatsApp</a>
 </div>
+<dl class="about-facts">
+<div><dt>Basée à</dt><dd>Dakar, Sénégal</dd></div>
+<div><dt>Clients</dt><dd>Entreprises et indépendants</dd></div>
+<div><dt>Zone</dt><dd>Tout le Sénégal, et à distance à l'international</dd></div>
+<div><dt>Contact</dt><dd>WhatsApp, téléphone, email</dd></div>
+<div><dt>Horaires</dt><dd>Lundi au vendredi, 9h à 18h</dd></div>
+</dl>
 </div></section>
 
 <section id="services" class="alt"><div class="w">
@@ -341,17 +347,28 @@ Ne rien publier sans l'accord du client. Pas de chiffres ni de témoignages non 
 </ol>
 </div></section>
 
-<section class="alt"><div class="w">
-<div class="eyebrow">Dans chaque projet</div>
-<h2>Ce que vous retrouvez sur tous nos sites</h2>
-<p class="sub">Quel que soit le budget, ces points font partie du travail.</p>
+<section id="pourquoi"><div class="w">
+<div class="eyebrow">Pourquoi nous choisir</div>
+<h2>Pourquoi choisir Site Web 221 ?</h2>
+<p class="sub">Six raisons concrètes, que vous pouvez vérifier dans le devis et pendant le projet.</p>
 <div class="inc">
-<div><h3>Adapté au téléphone</h3><p>La majorité de vos visiteurs viennent du mobile. Chaque page est pensée pour un petit écran.</p></div>
-<div><h3>Pages légères</h3><p>Des pages qui s'affichent vite, y compris sur une connexion moyenne.</p></div>
-<div><h3>Contact direct</h3><p>Bouton WhatsApp, téléphone et email pour que vos clients vous joignent en un clic.</p></div>
-<div><h3>Bases du référencement</h3><p>Titres, descriptions et structure soignés pour que Google comprenne votre site.</p></div>
-<div><h3>Contenu clair</h3><p>Des textes courts et directs, rédigés avec vous, sans jargon.</p></div>
-<div><h3>Suivi après lancement</h3><p>Nous restons disponibles après la mise en ligne pour les ajustements.</p></div>
+<div><h3>Des prix annoncés dès le départ</h3><p>Vitrine dès 150 000 FCFA, boutique en ligne dès 350 000 FCFA, sur mesure dès 500 000 FCFA. Le montant final figure dans le devis.</p></div>
+<div><h3>Une maquette validée avant de coder</h3><p>Vous voyez et approuvez le design avant le développement. Pas de surprise à la livraison.</p></div>
+<div><h3>Pensé pour le mobile</h3><p>La majorité de vos visiteurs viennent du téléphone. Chaque page est conçue pour un petit écran et reste légère sur une connexion moyenne.</p></div>
+<div><h3>Le paiement mobile money</h3><p>Votre boutique en ligne est prévue pour le paiement par mobile money, avec Shopify ou WooCommerce et une prise en main incluse.</p></div>
+<div><h3>Un interlocuteur direct</h3><p>Vous échangez directement avec nous, par WhatsApp, téléphone ou email. Votre devis arrive sous 24 à 48h.</p></div>
+<div><h3>Un suivi après le lancement</h3><p>Nous restons disponibles après la mise en ligne. Une maintenance mensuelle existe dès 25 000 FCFA.</p></div>
+</div>
+</div></section>
+
+<section id="engagements" class="alt"><div class="w">
+<div class="eyebrow">Nos engagements</div>
+<h2>Ce que nous vous garantissons</h2>
+<p class="sub">Trois règles que nous appliquons à chaque projet.</p>
+<div class="grid3">
+<div class="card static"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></div><h3>Transparence des tarifs</h3><p>Les prix affichés sont des points de départ. Le montant final est fixé dans le devis avant le début du travail, avec le détail de ce qui est inclus.</p></div>
+<div class="card static"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Respect des délais</h3><p>Le délai est écrit dans le devis : 24 à 48h pour recevoir votre devis, puis 1 à 6 semaines jusqu'à la mise en ligne selon le projet.</p></div>
+<div class="card static"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="#0066F4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>Accompagnement et assistance</h3><p>Nous restons joignables après la mise en ligne, par WhatsApp, téléphone ou email, du lundi au vendredi de 9h à 18h.</p></div>
 </div>
 </div></section>
 
@@ -370,8 +387,8 @@ Ne rien publier sans l'accord du client. Pas de chiffres ni de témoignages non 
 </div></section>
 
 <div class="cta"><div class="w">
-<div><h2>Un projet de site web ?</h2><p>Écrivez-nous sur WhatsApp, vous recevez un devis gratuit sous 24 à 48h.</p></div>
-<a class="btn" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">Écrire sur WhatsApp</a>
+<div><h2>Votre projet mérite un site professionnel. Parlons-en !</h2><p>Écrivez-nous sur WhatsApp ou appelez-nous : vous recevez un devis gratuit sous 24 à 48h, sans engagement.</p></div>
+<div class="row"><a class="btn" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">Écrire sur WhatsApp</a><a class="btn alt" href="tel:+221776827294">Appeler le +221 77 682 72 94</a></div>
 </div></div>
 
 <section id="contact"><div class="w ct">
@@ -425,7 +442,7 @@ Ne rien publier sans l'accord du client. Pas de chiffres ni de témoignages non 
 <footer class="dk">
 <div class="w">
 <div><span class="logo logo-tile"><img src="assets/logo.webp" width="150" height="52" alt="Site Web 221" loading="lazy"></span><p>Agence de création de sites web basée à Dakar, au service des entreprises et des indépendants.</p><a class="btn wa" href="https://wa.me/221776827294?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20web.">Écrire sur WhatsApp</a></div>
-<nav aria-label="Pied de page"><p class="foot-title">Navigation</p><a href="#services">Services et tarifs</a><a href="#methode">Méthode</a><a href="#faq">Questions</a></nav>
+<nav aria-label="Pied de page"><p class="foot-title">Navigation</p><a href="#a-propos">À propos</a><a href="#services">Services et tarifs</a><a href="#methode">Méthode</a><a href="#engagements">Engagements</a><a href="#faq">Questions</a></nav>
 <div><p class="foot-title">Contact</p><a href="tel:+221776827294">+221 77 682 72 94</a><a href="mailto:bam616173@gmail.com">bam616173@gmail.com</a><a href="https://wa.me/221776827294">WhatsApp</a></div>
 <div><p class="foot-title">Zone et horaires</p><p class="foot-info">Dakar et tout le Sénégal. Clients internationaux à distance.</p><p class="foot-info">Lundi au vendredi, 9h à 18h.</p></div>
 </div>
