@@ -23,7 +23,6 @@ header .w{display:flex;align-items:center;justify-content:space-between;height:7
 @media(min-width:901px){.links a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#0066F4;transform:scaleX(0);transform-origin:left;transition:transform .2s ease-out}.links a:hover:after{transform:scaleX(1)}}
 .tel{display:inline-flex;align-items:center;min-height:48px;margin-right:20px;font-size:15px;font-weight:600;color:#0B1830;white-space:nowrap;font-variant-numeric:tabular-nums}
 .tel:hover{color:#0055CC}
-@media(min-width:901px) and (max-width:1080px){.tel{display:none}}
 .nav-toggle{display:none;align-items:center;justify-content:center;width:48px;height:48px;margin-right:-10px;padding:0;background:transparent;border:0;border-radius:10px;color:#0B1830;cursor:pointer}
 .nav-toggle .i-close,.nav-toggle[aria-expanded=true] .i-open{display:none}
 .nav-toggle[aria-expanded=true] .i-close{display:block}
@@ -292,5 +291,4 @@ header .w{position:relative}
 .links{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;gap:26px}
 .tel{margin-left:auto}
 }
-@media(min-width:901px) and (max-width:1180px){.tel{display:none}.menu .btn{margin-left:auto}}
-@media(min-width:1181px){.menu .btn{margin-left:0}}
+@media(min-width:901px) and (max-width:1180px){.links{position:static;transform:none;margin:0 auto;gap:18px;font-size:14px}.tel{display:inline-flex;margin-left:0;margin-right:16px;font-size:14px}}
