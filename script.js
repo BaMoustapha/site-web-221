@@ -135,3 +135,11 @@
     bouton.hidden = entrees[0].isIntersecting;
   }, { threshold: 0.15 }).observe(contact);
 })();
+
+/* Mesure : clics vers WhatsApp (Vercel Web Analytics) */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://wa.me/"]');
+    if (a && window.va) window.va('event', { name: 'whatsapp_click' });
+  });
+})();
