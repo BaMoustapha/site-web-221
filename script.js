@@ -126,14 +126,19 @@
   });
 })();
 
-/* Le bouton flottant WhatsApp se masque quand la section contact est visible. */
+/* Le bouton flottant WhatsApp se masque quand le hero ou la section contact est visible. */
 (function () {
   var bouton = document.querySelector(".fab");
-  var contact = document.getElementById("contact");
-  if (!bouton || !contact || !("IntersectionObserver" in window)) return;
-  new IntersectionObserver(function (entrees) {
-    bouton.hidden = entrees[0].isIntersecting;
-  }, { threshold: 0.15 }).observe(contact);
+  var zones = [document.querySelector(".hero"), document.getElementById("contact")];
+  if (!bouton || !zones[0] || !zones[1] || !("IntersectionObserver" in window)) return;
+  var visibles = [false, false];
+  var obs = new IntersectionObserver(function (entrees) {
+    entrees.forEach(function (e) {
+      visibles[zones.indexOf(e.target)] = e.isIntersecting;
+    });
+    bouton.hidden = visibles[0] || visibles[1];
+  }, { threshold: [0, 0.15] });
+  zones.forEach(function (z) { obs.observe(z); });
 })();
 
 /* Mesure : clics vers WhatsApp (Vercel Web Analytics) */
