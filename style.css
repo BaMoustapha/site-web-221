@@ -14,7 +14,6 @@ ul,ol{padding:0;list-style:none}
 .w{max-width:1120px;margin:0 auto;padding:0 24px}
 .logo{display:inline-block;line-height:0}
 .logo img{display:block;width:150px;height:auto}
-.logo-tile{background:#fff;padding:10px 14px;border-radius:10px}
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #E6EAF1}
 header .w{display:flex;align-items:center;justify-content:space-between;height:70px}
 .menu{display:flex;align-items:center;flex:1;margin-left:40px}
