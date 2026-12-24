@@ -295,3 +295,6 @@ header .w{position:relative}
 
 .card-dark{justify-content:center}
 .card-dark .btn{margin-top:24px}
+
+@media(max-width:480px){.facts{grid-template-columns:auto auto;justify-content:start;gap:12px 28px}.facts strong{font-size:18px;white-space:nowrap}}
+@media(max-width:480px){.ct dl dt{flex:0 0 78px}.ct dl dd{min-width:0;overflow-wrap:anywhere}}
