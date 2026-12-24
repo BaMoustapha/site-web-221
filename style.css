@@ -292,3 +292,6 @@ header .w{position:relative}
 .tel{margin-left:auto}
 }
 @media(min-width:901px) and (max-width:1180px){.links{position:static;transform:none;margin:0 auto;gap:18px;font-size:14px}.tel{display:inline-flex;margin-left:0;margin-right:16px;font-size:14px}}
+
+.card-dark{justify-content:center}
+.card-dark .btn{margin-top:24px}
