@@ -285,3 +285,12 @@ main>section,.cta{content-visibility:auto;contain-intrinsic-size:auto 700px}
 #pour-qui{background:#fff}
 .about.alt .about-facts{background:#fff}
 .hero h1 em{white-space:nowrap}
+
+@media(min-width:901px){
+header .w{position:relative}
+.menu{display:contents}
+.links{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;gap:26px}
+.tel{margin-left:auto}
+}
+@media(min-width:901px) and (max-width:1180px){.tel{display:none}.menu .btn{margin-left:auto}}
+@media(min-width:1181px){.menu .btn{margin-left:0}}
