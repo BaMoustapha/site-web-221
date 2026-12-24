@@ -280,3 +280,9 @@ main>section,.cta{content-visibility:auto;contain-intrinsic-size:auto 700px}
 
 .field-error{margin-top:6px;font-size:13.5px;font-weight:500;color:#C4101B}
 .field-error:empty{display:none}
+
+.card.static p:last-child{margin-bottom:0}
+.pq-cta{margin-top:36px}
+#pour-qui{background:#fff}
+.about.alt .about-facts{background:#fff}
+.hero h1 em{white-space:nowrap}
