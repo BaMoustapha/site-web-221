@@ -298,8 +298,3 @@ header .w{position:relative}
 
 @media(max-width:480px){.facts{grid-template-columns:auto auto;justify-content:start;gap:12px 28px}.facts strong{font-size:18px;white-space:nowrap}}
 @media(max-width:480px){.ct dl dt{flex:0 0 78px}.ct dl dd{min-width:0;overflow-wrap:anywhere}}
-
-.proof{display:flex;flex-wrap:wrap;gap:10px 28px;margin:36px 0 0;padding:0;list-style:none;font-size:14px;color:#C3CFE5}
-.proof li{position:relative;padding-left:16px}
-.proof li:before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:2px;background:#FECC06}
-@media(max-width:600px){.proof{flex-direction:column;gap:8px;margin-top:28px}}
